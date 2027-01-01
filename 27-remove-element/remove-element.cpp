@@ -5,14 +5,10 @@ public:
         int k=0 ;
         for(int i=0; i<m; i++){
             if(nums[i] != val ){
+                nums[k] = nums[i];
                 k++;
             }
-            else{
-                nums[i]=0;
-            }
-
         }
-        sort(nums.begin(),nums.end(),greater<int>());
         return k;
     }
 };
